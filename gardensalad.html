@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garden Salad | Happy Bites Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1><i class="fas fa-utensils"></i> Happy Bites Restaurant</h1>
+  </header>
+
+  <main class="food-page">
+    <h2> Garden Salad</h2>
+    <img src="images/gardensalad.jpg" alt="Garden Salad" class="food-image">
+
+    <div class="food-details">
+      <p><strong>Price:</strong> R59.99</p>
+      <p><strong>Serving Size:</strong> 1 bowl</p>
+      <p><strong>Description:</strong> A fresh mix of lettuce, cucumber, tomato, and carrots — served with a light vinaigrette dressing. Perfect for a healthy start!</p>
+    </div>
+
+    <form action="thankyou.html" method="get" class="order-form">
+      <h3> Choose your extras:</h3>
+      <ul>
+        <li><label><input type="checkbox" name="extra" value="chicken"> Add Grilled Chicken</label></li>
+        <li><label><input type="checkbox" name="extra" value="feta"> Add Feta Cheese</label></li>
+        <li><label><input type="checkbox" name="extra" value="avocado"> Add Avocado</label></li>
+      </ul>
+
+      <h3>📝 Special Requests:</h3>
+      <textarea name="notes" placeholder="Add your notes or special requests here..."></textarea>
+
+      <button type="submit" class="order-btn">Place Order</button>
+    </form>
+
+    <a href="starters.html" class="back-link">← Back to Starters</a>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Happy Bites Restaurant | Made with ❤️ for food lovers</p>
+  </footer>
+</body>
+</html>

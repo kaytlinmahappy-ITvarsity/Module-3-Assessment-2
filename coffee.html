@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee | Happy Bites Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1><i class="fas fa-utensils"></i> Happy Bites Restaurant</h1>
+  </header>
+
+  <main class="food-page">
+    <h2>Hot Cappuccino</h2>
+    <img src="images/coffee.jpg" alt="Hot Cappuccino" class="food-image">
+
+    <div class="food-details">
+      <p><strong>Price:</strong> R30.00</p>
+      <p><strong>Serving Size:</strong> 250ml Cup</p>
+      <p><strong>Description:</strong> A classic cappuccino made with rich espresso, steamed milk, and a
+        thick layer of creamy foam.</p>
+    </div>
+
+    <form action="thankyou.html" method="get" class="order-form">
+        <h3>Choose your extras:</h3>
+      <ul>
+        <li><label><input type="checkbox" name="extra" value="cookies"> Chocolate Chip Cookies</label></li>
+        <li><label><input type="checkbox" name="extra" value="rusks"> Buttermilk Rusks</label></li>
+        <li><label><input type="checkbox" name="extra" value="honey"> Honey</label></li>
+      </ul>
+
+      <h3>📝 Special Requests:</h3>
+      <textarea name="notes" placeholder="Add your notes or special requests here..."></textarea>
+
+      <button type="submit" class="order-btn">Place Order</button>
+    </form>
+
+    <a href="drinks.html" class="back-link">← Back to Drinks</a>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Happy Bites Restaurant | Made with ❤️ for food lovers</p>
+  </footer>
+</body>
+</html>

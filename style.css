@@ -1,0 +1,268 @@
+/* General Page Styling */
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #333;
+  }
+  
+  /* Header */
+  header {
+    background-color: darkslategrey;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+    margin: 0;
+  }
+  
+  header p {
+    font-size: 1.1rem;
+    color: #e0e0e0;
+  }
+  
+  /* Navigation */
+  nav {
+    background-color: #2f4f4f; /* Slightly lighter darkslategrey */
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 0.7rem;
+  }
+  
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0.5rem 1rem;
+    font-weight: 600;
+    transition: 0.3s;
+  }
+  
+  nav a:hover {
+    color: #ffd700; /* Gold hover effect */
+    transform: scale(1.1);
+  }
+  
+  /* Main Section */
+  main {
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  
+  main h2 {
+    color: darkslategrey;
+    font-size: 1.8rem;
+  }
+  
+  main p {
+    color: #555;
+    margin-bottom: 2rem;
+  }
+  
+  /* Category Cards */
+  .category-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  
+  .category-card {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 240px;
+    text-decoration: none;
+    color: darkslategrey;
+    transition: 0.3s;
+  }
+  
+  .category-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+  }
+  
+  .category-card h3 {
+    padding: 1rem;
+    background-color: #f8f8f8;
+    font-size: 1.2rem;
+  }
+  
+  .category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Footer */
+  footer {
+    background-color: darkslategrey;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .category-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    nav {
+      flex-direction: column;
+    }
+  
+    nav a {
+      margin: 0.3rem 0;
+    }
+  }
+  
+  .food-page {
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: #3b6b6b;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  }
+
+  .food-page h2{
+    color: whitesmoke;
+  }
+  
+  .food-image {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .food-details p {
+    font-size: 1.1em;
+    line-height: 1.5;
+    color: black;
+  }
+  
+  .order-form {
+    text-align: left;
+    margin-top: 20px;
+  }
+  
+  .order-form ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .order-form li {
+    margin: 8px 0;
+  }
+  
+  textarea {
+    width: 100%;
+    height: 80px;
+    border-radius: 8px;
+    border: none;
+    padding: 10px;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .order-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: gold;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1em;
+    color: #2f4f4f;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: bold;
+  }
+  
+  .order-btn:hover {
+    background-color: #ffd700;
+  }
+  
+  .back-link {
+    display: block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: gold;
+  }
+
+  /* ===== Starters Page Styles ===== */
+.menu-page {
+    text-align: center;
+    padding: 40px 20px;
+  }
+  
+  .intro-text {
+    color: black;
+    margin-bottom: 30px;
+    font-size: 1.2em;
+  }
+  
+  .menu-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .menu-card {
+    background-color: #fff;
+    color: #333;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    overflow: hidden;
+    width: 300px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+  }
+  
+  .menu-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .menu-info {
+    padding: 20px;
+  }
+  
+  .menu-info h3 {
+    color: darkslategrey;
+    margin-bottom: 10px;
+  }
+  
+  .menu-info p {
+    font-size: 0.95em;
+    margin-bottom: 15px;
+  }
+  
+  .menu-btn {
+    background-color: gold;
+    color: black;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+  }
+  
+  .menu-btn:hover {
+    background-color: darkgoldenrod;
+  }
+  
+  
